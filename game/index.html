@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lantern Tide</title>
+<link rel="stylesheet" href="tide.css">
+<main>
+  <header>
+    <div><p class="label">NORTH QUARRY · EVENING SURVEY</p><h1>Lantern Tide</h1></div>
+    <dl><div><dt>Casts</dt><dd id="casts">6 / 6</dd></div><div><dt>Caught</dt><dd id="caught">0</dd></div><div><dt>Credits</dt><dd id="credits">0</dd></div></dl>
+  </header>
+  <div class="layout">
+    <section class="water" aria-label="Quarry cutaway">
+      <canvas width="960" height="560" id="quarry"></canvas>
+      <div class="caption"><span class="label">FIELD NOTES</span><strong id="status" aria-live="polite">Pick a depth and cast.</strong></div>
+    </section>
+    <aside>
+      <section>
+        <h2>Sounding chart</h2>
+        <div class="depths" aria-label="Fishing depth">
+          <button data-depth="0"><i></i><span>Shelf<small>4 metres</small></span></button>
+          <button data-depth="1"><i></i><span>Silt bed<small>9 metres</small></span></button>
+          <button data-depth="2"><i></i><span>Trench<small>15 metres</small></span></button>
+        </div>
+        <div class="meters" id="meters" hidden>
+          <label for="tension">Line tension <b id="load">0%</b></label><progress id="tension" max="100" value="0"></progress>
+          <p>Distance <b id="distance">0 m</b></p>
+        </div>
+        <button class="action" id="act">Cast line</button>
+        <p class="keys">↑ ↓ choose · Space cast, strike or hold to reel</p>
+      </section>
+      <section class="book" aria-label="Catch log"><h2>Survey log</h2><ol id="log"></ol></section>
+    </aside>
+  </div>
+  <footer>Record all three species in six casts. Release the reel when a fish surges.</footer>
+</main>
+<script src="tide.js" defer></script>
+</html>
